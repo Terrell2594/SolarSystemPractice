@@ -10,8 +10,14 @@ public class SolarSystem {
 
         FeatureSun Xros=new FeatureSun();
         Xros.temp="34324kj";
-        Xros.color="green";
+        Xros.Color="green";
         Xros.Radius="342342423424miles";
+
+        FeatureSun Zros=new FeatureSun();
+        Xros.temp="34324kj";
+        Xros.Color="green";
+        Xros.Radius="3423424234243miles";
 
     }
 }
+//if you have an issue switching the branch you use this command in git bash "git stash -u"

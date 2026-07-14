@@ -13,5 +13,10 @@ public class SolarSystem {
         Xros.color="green";
         Xros.Radius="342342423424miles";
 
+        FeatureSun Zros=new FeatureSun();
+        Xros.temp="34324kj";
+        Xros.color="green";
+        Xros.Radius="3423424234243miles";
+
     }
 }
